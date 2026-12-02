@@ -1,0 +1,11 @@
+cat
+bobcat
+dog
+I have two cats
+You have a cat
+The cat's favorite food is corn
+Do you like dogs or cats?
+caterpillar
+animals
+chubby bunny
+Hello world
